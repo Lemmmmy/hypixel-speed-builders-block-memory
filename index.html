@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Spb Block Test</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=VT323&display=swap"
+    rel="stylesheet"
+  />  
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <section class="target-banner">
+      <div>
+        <div class="target-label">Target Block</div>
+        <div id="targetBlock" class="target-block">Loading...</div>
+      </div>
+      <div class="controls">
+        <div class="block-picker">
+          <input
+            id="blockSearch"
+            type="text"
+            placeholder="Search target block..."
+            autocomplete="off"
+            aria-label="Search target block"
+          />
+          <div id="blockSuggestions" class="suggestions"></div>
+        </div>
+        <button id="randomBlockBtn" type="button">Random Block</button>
+      </div>
+    </section>
+
+    <div class="status">
+      <span id="progressText">0 / 0 matching builds found</span>
+    </div>
+
+    <div id="inputsList" class="inputs-list"></div>
+
+    <div class="actions">
+      <button id="revealBtn" type="button">Reveal Answers</button>
+      <button id="resetBtn" type="button">Reset</button>
+    </div>
+
+    <section id="results" class="results"></section>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
