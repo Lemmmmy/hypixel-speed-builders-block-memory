@@ -225,16 +225,8 @@
       "name": "camera-(easy)"
     },
     {
-      "id": 56,
-      "name": "camera-easy"
-    },
-    {
       "id": 57,
       "name": "camera-(insane)"
-    },
-    {
-      "id": 57,
-      "name": "camera-insane"
     },
     {
       "id": 58,
@@ -365,16 +357,8 @@
       "name": "clownfish-(large)"
     },
     {
-      "id": 89,
-      "name": "clownfish-large"
-    },
-    {
       "id": 90,
       "name": "clownfish-(small)"
-    },
-    {
-      "id": 90,
-      "name": "clownfish-small"
     },
     {
       "id": 91,
@@ -471,6 +455,10 @@
     {
       "id": 114,
       "name": "desert-well-(easy)"
+    },
+    {
+      "id": 114,
+      "name": "desert-well"
     },
     {
       "id": 115,
@@ -773,20 +761,12 @@
       "name": "island"
     },
     {
-      "id": 189,
+      "id": 190,
       "name": "jail-(hard)"
     },
     {
-      "id": 190,
-      "name": "jail-(simple)"
-    },
-    {
-      "id": 190,
-      "name": "jail-hard"
-    },
-    {
       "id": 191,
-      "name": "jail-simple"
+      "name": "jail-(simple)"
     },
     {
       "id": 192,
@@ -795,10 +775,6 @@
     {
       "id": 193,
       "name": "jam-jar"
-    },
-    {
-      "id": 193,
-      "name": "jellyfish-(easter)"
     },
     {
       "id": 194,
@@ -1037,20 +1013,12 @@
       "name": "paint-can"
     },
     {
-      "id": 252,
+      "id": 253,
       "name": "painting-(horizontal)"
     },
     {
-      "id": 253,
-      "name": "painting-(vertical)"
-    },
-    {
-      "id": 253,
-      "name": "painting-horizontal"
-    },
-    {
       "id": 254,
-      "name": "painting-vertical"
+      "name": "painting-(vertical)"
     },
     {
       "id": 255,
@@ -1133,20 +1101,12 @@
       "name": "pond"
     },
     {
-      "id": 274,
+      "id": 275,
       "name": "pool-table-(easy)"
     },
     {
-      "id": 275,
-      "name": "pool-table-(insane)"
-    },
-    {
-      "id": 275,
-      "name": "pool-table-easy"
-    },
-    {
       "id": 276,
-      "name": "pool-table-insane"
+      "name": "pool-table-(insane)"
     },
     {
       "id": 277,
@@ -1159,10 +1119,6 @@
     {
       "id": 279,
       "name": "popsicle"
-    },
-    {
-      "id": 279,
-      "name": "potion-(halloween)"
     },
     {
       "id": 280,
@@ -1185,24 +1141,12 @@
       "name": "pufferfish"
     },
     {
-      "id": 284,
+      "id": 285,
       "name": "pumpkin-patch-(easy)"
     },
     {
-      "id": 285,
+      "id": 286,
       "name": "pumpkin-patch-(medium)"
-    },
-    {
-      "id": 285,
-      "name": "pumpkin-patch-easy"
-    },
-    {
-      "id": 286,
-      "name": "pie"
-    },
-    {
-      "id": 286,
-      "name": "pumpkin-patch-medium"
     },
     {
       "id": 287,
@@ -1553,20 +1497,12 @@
       "name": "top-hat"
     },
     {
-      "id": 373,
+      "id": 374,
       "name": "torch-(hard)"
     },
     {
-      "id": 374,
-      "name": "torch-(medium)"
-    },
-    {
-      "id": 374,
-      "name": "torch-hard"
-    },
-    {
       "id": 375,
-      "name": "torch-medium"
+      "name": "torch-(medium)"
     },
     {
       "id": 376,
@@ -1613,28 +1549,16 @@
       "name": "tulip"
     },
     {
-      "id": 386,
+      "id": 387,
       "name": "turret-(easy)"
     },
     {
-      "id": 387,
+      "id": 388,
       "name": "turret-(medium)"
     },
     {
-      "id": 387,
-      "name": "turret-easy"
-    },
-    {
-      "id": 388,
-      "name": "turret-(simple)"
-    },
-    {
-      "id": 388,
-      "name": "turret-medium"
-    },
-    {
       "id": 389,
-      "name": "turret-simple"
+      "name": "turret-(simple)"
     },
     {
       "id": 390,
@@ -1762,7 +1686,6 @@
     ],
     "minecraft:andesite": [
       170,
-      189,
       190
     ],
     "minecraft:beacon": [
@@ -1796,7 +1719,6 @@
       224,
       227,
       239,
-      286,
       287,
       300,
       305,
@@ -1804,7 +1726,6 @@
       390
     ],
     "minecraft:birch_slab": [
-      286,
       287,
       300
     ],
@@ -1815,9 +1736,7 @@
       390
     ],
     "minecraft:black_carpet": [
-      274,
       275,
-      374,
       375
     ],
     "minecraft:black_stained_glass": [
@@ -1938,7 +1857,6 @@
       378,
       380,
       385,
-      386,
       387,
       390,
       391,
@@ -1982,7 +1900,6 @@
       117,
       154,
       173,
-      253,
       254,
       296,
       331,
@@ -2046,18 +1963,17 @@
       122,
       164,
       185,
-      279,
       280,
       297,
       342,
       394
     ],
     "minecraft:cactus": [
+      114,
       115,
       230
     ],
     "minecraft:carved_pumpkin": [
-      284,
       285,
       286,
       288,
@@ -2071,6 +1987,7 @@
       345
     ],
     "minecraft:chiseled_sandstone": [
+      114,
       115
     ],
     "minecraft:clay": [
@@ -2124,7 +2041,6 @@
       69,
       91,
       348,
-      387,
       388
     ],
     "minecraft:cobblestone_wall": [
@@ -2138,7 +2054,6 @@
       145,
       148,
       174,
-      189,
       190,
       191,
       192,
@@ -2184,17 +2099,14 @@
       204,
       217,
       241,
-      252,
       253,
       260,
       299,
       318,
       351,
       368,
-      373,
       374,
       382,
-      388,
       389,
       391,
       395,
@@ -2213,7 +2125,6 @@
       70,
       152,
       272,
-      275,
       276,
       306,
       307
@@ -2306,7 +2217,6 @@
       197,
       236,
       250,
-      284,
       285,
       286
     ],
@@ -2357,7 +2267,6 @@
       212,
       220,
       226,
-      253,
       254,
       290,
       326,
@@ -2453,7 +2362,6 @@
       105,
       167,
       265,
-      274,
       275,
       276,
       329,
@@ -2482,7 +2390,6 @@
       70,
       136,
       174,
-      388,
       389,
       395
     ],
@@ -2508,7 +2415,6 @@
       251,
       259,
       273,
-      275,
       276,
       350,
       392
@@ -2612,12 +2518,10 @@
       140,
       168,
       173,
-      193,
       194,
       195,
       206,
       216,
-      252,
       253,
       254,
       352,
@@ -2655,7 +2559,6 @@
     "minecraft:lime_stained_glass": [
       73,
       202,
-      279,
       280
     ],
     "minecraft:lime_stained_glass_pane": [
@@ -2775,7 +2678,6 @@
       235,
       247,
       274,
-      374,
       375,
       399
     ],
@@ -2820,7 +2722,6 @@
       127,
       228,
       271,
-      275,
       276,
       288,
       311,
@@ -2853,6 +2754,7 @@
     "minecraft:oak_wall_sign": [
       50,
       92,
+      111,
       210
     ],
     "minecraft:obsidian": [
@@ -2867,7 +2769,6 @@
       207
     ],
     "minecraft:orange_stained_glass": [
-      286,
       287
     ],
     "minecraft:orange_stained_glass_pane": [
@@ -2887,7 +2788,6 @@
       90,
       123,
       143,
-      286,
       287,
       289,
       314,
@@ -2908,7 +2808,6 @@
       288,
       296,
       336,
-      374,
       375,
       377
     ],
@@ -2950,7 +2849,6 @@
       156,
       170,
       175,
-      189,
       190,
       191,
       192,
@@ -2960,7 +2858,6 @@
       301,
       314,
       379,
-      386,
       387
     ],
     "minecraft:polished_diorite": [
@@ -2986,7 +2883,6 @@
       96,
       127,
       137,
-      193,
       194,
       296
     ],
@@ -3299,6 +3195,7 @@
     "minecraft:sandstone_stairs": [
       89,
       90,
+      114,
       115,
       171,
       358,
@@ -3317,7 +3214,6 @@
       236,
       250,
       274,
-      284,
       285,
       286
     ],
@@ -3325,7 +3221,6 @@
       72
     ],
     "minecraft:slime_block": [
-      279,
       280
     ],
     "minecraft:smooth_stone_slab": [
@@ -3424,12 +3319,10 @@
       210,
       216,
       224,
-      253,
       254,
       262,
       263,
       266,
-      274,
       275,
       276,
       294,
@@ -3448,7 +3341,6 @@
       360,
       361,
       363,
-      374,
       375,
       381,
       383,
@@ -3470,9 +3362,7 @@
       193,
       218,
       267,
-      275,
       276,
-      279,
       280,
       295,
       306,
@@ -3493,7 +3383,6 @@
       210,
       216,
       218,
-      275,
       276,
       330,
       393,
@@ -3551,7 +3440,6 @@
       347,
       348,
       372,
-      373,
       374,
       379,
       395,
@@ -3563,7 +3451,6 @@
       212,
       252,
       347,
-      386,
       387,
       388
     ],
@@ -3774,14 +3661,12 @@
       181,
       183,
       240,
-      253,
       254,
       265,
       279,
       296,
       352,
       353,
-      373,
       374,
       375
     ]
